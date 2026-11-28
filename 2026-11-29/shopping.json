@@ -1,0 +1,196 @@
+{
+ "week": "2026-11-29",
+ "items": [
+  {
+   "name": "Organic boneless skinless chicken breast",
+   "query": "Just Bare organic boneless skinless chicken breast",
+   "prefer": "Just Bare organic boneless skinless chicken breast fillets, about 1 lb (smallest pack)",
+   "qty": 1,
+   "uses": [
+    "oregano-chicken-couscous"
+   ],
+   "if_out_of_stock": "Any organic or no-antibiotics boneless skinless chicken breast or thin-sliced cutlets, 12–16 oz; recipe unchanged (cutlets skip the slicing)."
+  },
+  {
+   "name": "Boneless pork chops",
+   "query": "Niman Ranch boneless pork chops",
+   "prefer": "Niman Ranch boneless center-cut pork chops, 2 chops about 12–16 oz total",
+   "qty": 1,
+   "uses": [
+    "greek-pork-chops"
+   ],
+   "if_out_of_stock": "Any pasture-raised or no-antibiotics boneless pork chops about 1 inch thick, 12–16 oz; recipe unchanged."
+  },
+  {
+   "name": "Organic baby spinach",
+   "query": "organic baby spinach 5 oz",
+   "prefer": "Organic baby spinach, 5 oz clamshell (smallest size)",
+   "qty": 1,
+   "uses": [
+    "oregano-chicken-couscous",
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "Organic baby spinach & arugula mix 5 oz, or conventional baby spinach 5–6 oz; recipes unchanged."
+  },
+  {
+   "name": "Organic English cucumber",
+   "query": "organic English cucumber",
+   "prefer": "Organic English cucumber, 1 count",
+   "qty": 1,
+   "uses": [
+    "oregano-chicken-couscous",
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "Conventional English cucumber, or 2–3 mini cucumbers."
+  },
+  {
+   "name": "Flat-leaf parsley",
+   "query": "Italian parsley bunch",
+   "prefer": "Italian (flat-leaf) parsley, 1 bunch; organic if same size",
+   "qty": 1,
+   "uses": [
+    "greek-pork-chops",
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "Curly parsley bunch; or a 0.5 oz parsley pack plus nothing else (use less on the skillet)."
+  },
+  {
+   "name": "Lemons",
+   "query": "lemon",
+   "prefer": "Single conventional lemons",
+   "qty": 2,
+   "uses": [
+    "oregano-chicken-couscous",
+    "greek-pork-chops",
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "Organic lemons (single or smallest bag)."
+  },
+  {
+   "name": "Roma tomato",
+   "query": "roma tomato",
+   "prefer": "1 conventional Roma tomato (single)",
+   "qty": 1,
+   "uses": [
+    "oregano-chicken-couscous"
+   ],
+   "if_out_of_stock": "1 vine tomato, or the smallest pack of cherry/grape tomatoes (use about 6, halved)."
+  },
+  {
+   "name": "Yellow onion",
+   "query": "yellow onion",
+   "prefer": "1 small conventional yellow onion (single, not a bag)",
+   "qty": 1,
+   "uses": [
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "1 shallot or ½ red onion; recipe unchanged."
+  },
+  {
+   "name": "Green bell pepper",
+   "query": "green bell pepper",
+   "prefer": "1 conventional green bell pepper (single)",
+   "qty": 1,
+   "uses": [
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "1 red, yellow or orange bell pepper (a little sweeter, per the recipe notes)."
+  },
+  {
+   "name": "Organic baby red potatoes",
+   "query": "organic baby red potatoes",
+   "prefer": "Organic baby red potatoes, 1.5 lb bag (smallest); conventional if only larger organic bags",
+   "qty": 1,
+   "uses": [
+    "greek-pork-chops"
+   ],
+   "if_out_of_stock": "Baby gold / Yukon gold potatoes, smallest bag; recipe unchanged."
+  },
+  {
+   "name": "Trimmed green beans",
+   "query": "trimmed green beans 8 oz",
+   "prefer": "Pre-washed trimmed green beans (haricots verts OK), 8 oz bag",
+   "qty": 1,
+   "uses": [
+    "greek-pork-chops"
+   ],
+   "if_out_of_stock": "Loose green beans about ½ lb, or a 12 oz bag (use 8 oz)."
+  },
+  {
+   "name": "Crumbled feta",
+   "query": "Athenos crumbled feta",
+   "prefer": "Athenos traditional crumbled feta, 6 oz",
+   "qty": 1,
+   "uses": [
+    "oregano-chicken-couscous",
+    "greek-pork-chops",
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "Any crumbled feta 5–6 oz, or a 4 oz plus nothing else (use a little less on each night)."
+  },
+  {
+   "name": "Tzatziki",
+   "query": "Cedar's tzatziki",
+   "prefer": "Cedar's tzatziki, 8 oz tub (or the smallest tzatziki tub available)",
+   "qty": 1,
+   "uses": [
+    "greek-pork-chops",
+    "oregano-chicken-couscous"
+   ],
+   "if_out_of_stock": "Any store-bought tzatziki 7–12 oz; or one Fage Total 5% 5.3 oz cup (stir in grated cucumber, lemon and salt)."
+  },
+  {
+   "name": "Pearl couscous",
+   "query": "pearl couscous",
+   "prefer": "Pearl / Israeli couscous, smallest box (about 8–10 oz)",
+   "qty": 1,
+   "uses": [
+    "oregano-chicken-couscous"
+   ],
+   "if_out_of_stock": "Orzo, smallest box (cook about 9–10 minutes, drain, then cool in the bowl as written)."
+  },
+  {
+   "name": "Eggs",
+   "query": "organic pasture raised eggs 6 count",
+   "prefer": "Organic pasture-raised large eggs, half dozen (smallest pack)",
+   "qty": 1,
+   "uses": [
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "Any organic or cage-free large eggs, 6 count (or 12 if 6 is unavailable)."
+  },
+  {
+   "name": "Whole-wheat pita",
+   "query": "whole wheat pita bread",
+   "prefer": "Whole-wheat pita, smallest pack (about 5–6 pitas); rest get frozen",
+   "qty": 1,
+   "uses": [
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "White pita or naan, smallest pack; or a small crusty baguette."
+  },
+  {
+   "name": "Fire-roasted diced tomatoes",
+   "query": "Muir Glen organic fire roasted diced tomatoes",
+   "prefer": "Muir Glen organic fire-roasted diced tomatoes, 14.5 oz can",
+   "qty": 1,
+   "uses": [
+    "shakshuka-feta"
+   ],
+   "if_out_of_stock": "Regular organic diced tomatoes 14.5 oz; add a pinch of smoked paprika to the sauce."
+  }
+ ],
+ "pantry_check": [
+  "Dried oregano",
+  "Garlic powder",
+  "Ground coriander",
+  "Sweet paprika",
+  "Ground cumin",
+  "Red pepper flakes (optional)",
+  "Golden raisins (optional)",
+  "Olive oil",
+  "Salt and pepper",
+  "Already at home, never buy: soy sauce, sriracha, rice vinegar, toasted sesame oil, sesame seeds, BBQ sauce",
+  "Garlic: 1 clove from a leftover head (or ¼ tsp garlic powder); no garlic bought"
+ ]
+}
