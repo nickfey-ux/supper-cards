@@ -1,0 +1,178 @@
+{
+ "week": "2026-12-06",
+ "items": [
+  {
+   "name": "Salmon fillets",
+   "query": "Atlantic salmon fillet skin on 12 oz",
+   "prefer": "Responsibly farmed or wild salmon fillets, 2 portions about 6 oz each (about 12 oz total); skin-on or skinless both fine",
+   "qty": 1,
+   "uses": [
+    "greek-sheet-pan-salmon"
+   ],
+   "if_out_of_stock": "Any salmon fillet 10–16 oz cut into 2 portions (frozen individually wrapped fillets are fine; thaw in the fridge overnight Saturday); recipe unchanged."
+  },
+  {
+   "name": "Organic boneless skinless chicken thighs",
+   "query": "Just Bare organic boneless skinless chicken thighs",
+   "prefer": "Just Bare organic boneless skinless chicken thighs, about 1 lb (smallest pack)",
+   "qty": 1,
+   "uses": [
+    "chermoula-chicken-couscous"
+   ],
+   "if_out_of_stock": "Any organic or no-antibiotics boneless skinless chicken thighs 1–1.25 lb; or chicken breast cut into 4 cutlets (same 165°F target, check 2 minutes earlier)."
+  },
+  {
+   "name": "Organic ground turkey 93% lean",
+   "query": "organic ground turkey 93% lean 1 lb",
+   "prefer": "Organic ground turkey 93/7, 1 lb (e.g. Plainville, Diestel or Just Bare)",
+   "qty": 1,
+   "uses": [
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "Any 93% or 85% lean ground turkey 1 lb, or organic ground chicken 1 lb; recipe unchanged (165°F)."
+  },
+  {
+   "name": "Organic grape tomatoes",
+   "query": "organic grape tomatoes 10 oz",
+   "prefer": "Organic grape tomatoes, 10 oz (smallest pack)",
+   "qty": 1,
+   "uses": [
+    "greek-sheet-pan-salmon",
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "Conventional grape or cherry tomatoes 10–12 oz; recipes unchanged."
+  },
+  {
+   "name": "Lemons",
+   "query": "lemon",
+   "prefer": "2 single conventional lemons",
+   "qty": 2,
+   "uses": [
+    "greek-sheet-pan-salmon",
+    "chermoula-chicken-couscous",
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "Organic lemons (2) or a small bag; recipes unchanged."
+  },
+  {
+   "name": "Flat-leaf parsley",
+   "query": "flat leaf parsley bunch",
+   "prefer": "Flat-leaf (Italian) parsley, 1 bunch, conventional",
+   "qty": 1,
+   "uses": [
+    "greek-sheet-pan-salmon",
+    "chermoula-chicken-couscous",
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "Curly parsley bunch, or a 0.5 oz pack of parsley; recipes unchanged."
+  },
+  {
+   "name": "Red onion",
+   "query": "red onion",
+   "prefer": "1 single red onion (conventional fine)",
+   "qty": 1,
+   "uses": [
+    "chermoula-chicken-couscous",
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "1 yellow onion; recipes unchanged."
+  },
+  {
+   "name": "Cubed butternut squash",
+   "query": "butternut squash cubed fresh",
+   "prefer": "Fresh pre-cut cubed butternut squash, smallest pack about 10–16 oz (organic if similar size)",
+   "qty": 1,
+   "uses": [
+    "chermoula-chicken-couscous"
+   ],
+   "if_out_of_stock": "1 small sweet potato (about 12 oz), cut into ¾-inch cubes; same roast time."
+  },
+  {
+   "name": "Organic zucchini",
+   "query": "organic zucchini",
+   "prefer": "2 organic zucchini (about 1 lb total)",
+   "qty": 2,
+   "uses": [
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "2 conventional zucchini or yellow squash; recipe unchanged."
+  },
+  {
+   "name": "Red bell pepper",
+   "query": "red bell pepper",
+   "prefer": "1 red bell pepper (organic if sold singly)",
+   "qty": 1,
+   "uses": [
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "1 orange or yellow bell pepper; recipe unchanged."
+  },
+  {
+   "name": "Tzatziki",
+   "query": "Cedar's tzatziki 8 oz",
+   "prefer": "Cedar's tzatziki (or similar Greek-yogurt tzatziki), 8 oz tub (smallest)",
+   "qty": 1,
+   "uses": [
+    "greek-sheet-pan-salmon",
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "Another brand of tzatziki 7–10 oz; or one more Fage 5.3 oz cup (stir in a little grated cucumber, lemon and dried dill at home)."
+  },
+  {
+   "name": "Crumbled feta",
+   "query": "Athenos crumbled feta 4 oz",
+   "prefer": "Athenos traditional crumbled feta, 4 oz (smallest)",
+   "qty": 1,
+   "uses": [
+    "greek-sheet-pan-salmon",
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "Any crumbled or block feta 4–6 oz; recipes unchanged."
+  },
+  {
+   "name": "Greek yogurt",
+   "query": "Fage Total 5% Greek yogurt 5.3 oz",
+   "prefer": "Fage Total 5% plain Greek yogurt, single 5.3 oz cup (real Greek yogurt, not skyr)",
+   "qty": 1,
+   "uses": [
+    "chermoula-chicken-couscous",
+    "turkey-meatballs-tzatziki"
+   ],
+   "if_out_of_stock": "Fage Total 2% 5.3 oz or another plain Greek yogurt single cup (not skyr); recipes unchanged."
+  },
+  {
+   "name": "Dijon mustard",
+   "query": "Dijon mustard small jar",
+   "prefer": "Dijon mustard, smallest jar (e.g. Maille or Grey Poupon about 7–8 oz); keeps for later weeks",
+   "qty": 1,
+   "uses": [
+    "greek-sheet-pan-salmon"
+   ],
+   "if_out_of_stock": "Any Dijon or whole-grain mustard, smallest size; recipe unchanged."
+  },
+  {
+   "name": "Chicken base",
+   "query": "Better Than Bouillon roasted chicken base 8 oz",
+   "prefer": "Better Than Bouillon roasted chicken base, 8 oz jar (organic or reduced-sodium fine); keeps months for future couscous/rice",
+   "qty": 1,
+   "uses": [
+    "chermoula-chicken-couscous"
+   ],
+   "if_out_of_stock": "Low-sodium chicken bouillon cubes, smallest pack (use ½ cube), or skip and season the couscous with extra salt and lemon."
+  }
+ ],
+ "pantry_check": [
+  "Dried oregano",
+  "Garlic powder",
+  "Ground cumin",
+  "Ground coriander",
+  "Sweet paprika",
+  "Red pepper flakes",
+  "Butter",
+  "Olive oil",
+  "Salt and pepper",
+  "Leftovers used, don't buy: ~¾ lb baby red potatoes, ~¾ cup pearl couscous, 1 frozen whole-wheat pita",
+  "Already at home, never buy: soy sauce, sriracha, rice vinegar, toasted sesame oil, sesame seeds, BBQ sauce",
+  "Garlic: none bought (garlic powder used; a leftover clove is optional)"
+ ]
+}
