@@ -1,0 +1,165 @@
+{
+ "week": "2026-12-20",
+ "items": [
+  {
+   "name": "Salmon fillets, skin on, 10–12 oz",
+   "query": "Atlantic salmon fillet skin on",
+   "prefer": "Responsibly farmed or wild salmon fillets, skin on, 2 portions about 5–6 oz each (10–12 oz total)",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "Any salmon fillet 10–16 oz cut into 2 portions (skinless is fine: sear the presentation side first; frozen individually wrapped fillets are fine, thaw in the fridge overnight). Recipe unchanged."
+  },
+  {
+   "name": "Just Bare organic boneless skinless chicken breasts, about 1 lb",
+   "query": "Just Bare organic boneless skinless chicken breast",
+   "prefer": "Just Bare organic boneless skinless chicken breasts, smallest pack (about 1–1.3 lb)",
+   "qty": 1,
+   "uses": [
+    "chicken-moutarde"
+   ],
+   "if_out_of_stock": "Any organic or no-antibiotics boneless skinless chicken breasts 1–1.3 lb; or boneless skinless thighs 1 lb (same 165°F, roast 12–15 min)."
+  },
+  {
+   "name": "Niman Ranch pork tenderloin, about 1 lb",
+   "query": "Niman Ranch pork tenderloin",
+   "prefer": "Niman Ranch pork tenderloin, about 1–1.25 lb (one tenderloin)",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any pork tenderloin 1–1.25 lb, or 1 lb boneless pork loin chops cut into ½-inch cubes (same 145°F); or 1 lb boneless skinless chicken breast cubes (cook to 165°F, Mel's own chicken version)."
+  },
+  {
+   "name": "365 organic trimmed green beans, 12 oz",
+   "query": "organic trimmed green beans 12 oz",
+   "prefer": "365 Whole Foods organic trimmed green beans, 12 oz bag",
+   "qty": 2,
+   "uses": [
+    "salmon-dill-zaatar-couscous",
+    "chicken-moutarde"
+   ],
+   "if_out_of_stock": "Conventional trimmed green beans 2 × 12 oz, or about 1½ lb loose green beans (trim them yourself). Recipes unchanged."
+  },
+  {
+   "name": "Organic baby spinach, 5 oz",
+   "query": "organic baby spinach 5 oz",
+   "prefer": "Organic baby spinach, 5 oz clamshell (smallest)",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Conventional baby spinach 5–6 oz, or 5 oz baby kale. Recipe unchanged."
+  },
+  {
+   "name": "Organic grape tomatoes, 10 oz",
+   "query": "organic grape tomatoes 10 oz",
+   "prefer": "Organic grape tomatoes, 10 oz (smallest pack)",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any grape or cherry tomatoes 10–12 oz. Recipe unchanged."
+  },
+  {
+   "name": "Organic red bell pepper, 1",
+   "query": "organic red bell pepper",
+   "prefer": "1 organic red bell pepper (single)",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Conventional red, orange or yellow bell pepper, 1. Recipe unchanged."
+  },
+  {
+   "name": "Lemons, 2 (conventional)",
+   "query": "lemon",
+   "prefer": "2 single conventional lemons",
+   "qty": 2,
+   "uses": [
+    "salmon-dill-zaatar-couscous",
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Organic lemons, or a small bag; use 1½ and keep the rest."
+  },
+  {
+   "name": "Fresh dill, 0.5 oz pack",
+   "query": "fresh dill",
+   "prefer": "Fresh dill, 0.5 oz clamshell (smallest)",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "1 tsp dried dill in the sauce and skip the frond garnish (or use chopped parsley on top)."
+  },
+  {
+   "name": "Flat-leaf parsley, 1 bunch",
+   "query": "organic flat leaf parsley bunch",
+   "prefer": "1 bunch flat-leaf (Italian) parsley, organic if available",
+   "qty": 1,
+   "uses": [
+    "chicken-moutarde",
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Curly parsley bunch, or a 0.5 oz parsley pack. Recipes unchanged."
+  },
+  {
+   "name": "Athenos feta, 4 oz",
+   "query": "Athenos feta 4 oz",
+   "prefer": "Athenos traditional feta, 4 oz — a block/chunk if offered, else crumbled 4 oz",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any feta 4–6 oz (block preferred). Recipe unchanged."
+  },
+  {
+   "name": "Sour cream, 8 oz",
+   "query": "Daisy sour cream 8 oz",
+   "prefer": "Daisy pure & natural sour cream, 8 oz (smallest tub)",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "Any regular sour cream 8 oz; or a 5.3 oz cup of Fage Total 5% Greek yogurt (slightly tangier sauce)."
+  },
+  {
+   "name": "Philadelphia cream cheese, 8 oz block",
+   "query": "Philadelphia original cream cheese 8 oz",
+   "prefer": "Philadelphia original cream cheese, 8 oz brick (smallest)",
+   "qty": 1,
+   "uses": [
+    "chicken-moutarde"
+   ],
+   "if_out_of_stock": "Any plain full-fat cream cheese brick 8 oz, or a tub of plain cream cheese spread (use 2 oz)."
+  },
+  {
+   "name": "Plain couscous, smallest box",
+   "query": "Near East original plain couscous",
+   "prefer": "Near East original plain couscous 10 oz box (regular fine couscous, NOT pearl); keeps for later weeks",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "365 or Roland plain couscous (smallest box); or 2½ oz orzo from your box, boiled 8 minutes and drained, instead."
+  },
+  {
+   "name": "Za'atar, small jar",
+   "query": "za'atar seasoning",
+   "prefer": "Za'atar spice blend, smallest jar (about 1–2 oz)",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "Skip it: mix ½ tsp dried oregano (or thyme) with 1 tsp of your sesame seeds and a little extra lemon zest."
+  }
+ ],
+ "pantry_check": [
+  "Dried oregano, garlic powder, red pepper flakes",
+  "Butter, olive oil, salt and pepper; foil or cooking spray",
+  "Leftovers used, don't buy: orzo (4 oz of the box), Better Than Bouillon chicken base, Dijon mustard, 2 garlic cloves",
+  "Already at home, never buy: soy sauce, sriracha, rice vinegar, toasted sesame oil, sesame seeds, BBQ sauce",
+  "Garlic: none bought (about 2 heads still at home)"
+ ]
+}
