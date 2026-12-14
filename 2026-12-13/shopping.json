@@ -1,0 +1,137 @@
+{
+ "week": "2026-12-13",
+ "items": [
+  {
+   "name": "Chicken thighs, boneless skinless",
+   "query": "Just Bare organic boneless skinless chicken thighs",
+   "prefer": "Just Bare organic boneless skinless chicken thighs, smallest pack (about 1 lb); otherwise another organic or pasture-raised brand",
+   "qty": 1,
+   "uses": "Sun lemon chicken orzo",
+   "if_out_of_stock": "Any organic boneless skinless thighs about 1 lb; or boneless skinless chicken breasts about 1 lb (sear 5 min, simmer 12–15 min to 165°F)"
+  },
+  {
+   "name": "Pork tenderloin",
+   "query": "Niman Ranch pork tenderloin",
+   "prefer": "Niman Ranch pork tenderloin, one piece about 1–1.5 lb (need about 1¼ lb total: 12 oz Mon + 8 oz Wed)",
+   "qty": 1,
+   "uses": "Mon pork tenderloin; Wed kimchi fried rice (8 oz, frozen)",
+   "if_out_of_stock": "Another natural/organic pork tenderloin about 1–1.5 lb. If only a 2-pack, buy it and freeze the extra. If only ~1 lb: 10 oz Mon, 6 oz Wed plus an extra egg each"
+  },
+  {
+   "name": "Zucchini",
+   "query": "organic zucchini",
+   "prefer": "Organic zucchini, sold each (medium)",
+   "qty": 2,
+   "uses": "Sun orzo; Mon pork tenderloin",
+   "if_out_of_stock": "Conventional zucchini x2, or 1 yellow squash per missing zucchini"
+  },
+  {
+   "name": "Lemons",
+   "query": "lemon",
+   "prefer": "Conventional lemons, sold each",
+   "qty": 2,
+   "uses": "Sun orzo; Mon pork tenderloin",
+   "if_out_of_stock": "Organic lemons, or a 2 lb bag only if singles are unavailable"
+  },
+  {
+   "name": "Fresh thyme",
+   "query": "fresh thyme",
+   "prefer": "Smallest pack, 0.5–0.75 oz",
+   "qty": 1,
+   "uses": "Sun orzo; Mon garnish",
+   "if_out_of_stock": "Skip; use 1 tsp dried thyme from pantry on Sunday (reviewers say dried works) and scallions only on Monday"
+  },
+  {
+   "name": "Scallions",
+   "query": "green onions bunch",
+   "prefer": "1 bunch, organic if same size",
+   "qty": 1,
+   "uses": "Mon garnish; Wed fried rice",
+   "if_out_of_stock": "Fresh chives 0.5 oz"
+  },
+  {
+   "name": "Garlic",
+   "query": "organic garlic 3 count",
+   "prefer": "Organic garlic 3-count sleeve",
+   "qty": 1,
+   "uses": "All three (5 cloves)",
+   "if_out_of_stock": "1 conventional garlic head"
+  },
+  {
+   "name": "Yukon Gold potatoes",
+   "query": "yukon gold potatoes",
+   "prefer": "About 12 oz: 2 large loose Yukon Golds if sold each; otherwise the smallest bag (1.5 lb), organic preferred",
+   "qty": 1,
+   "uses": "Mon pork tenderloin",
+   "if_out_of_stock": "Baby yellow or baby red potatoes, smallest bag (halve or quarter them)"
+  },
+  {
+   "name": "Yellow onion",
+   "query": "yellow onion",
+   "prefer": "1 medium yellow onion, sold each, organic if available",
+   "qty": 1,
+   "uses": "Mon pork tenderloin",
+   "if_out_of_stock": "1 red onion or 1 shallot pack"
+  },
+  {
+   "name": "Enoki mushrooms",
+   "query": "enoki mushrooms",
+   "prefer": "Enoki mushrooms, 7 oz (200 g) pack",
+   "qty": 1,
+   "uses": "Wed kimchi fried rice",
+   "if_out_of_stock": "Sliced shiitake 3.5–5 oz or sliced baby bella 8 oz (saute 3 min instead of 1½)"
+  },
+  {
+   "name": "Feta, crumbled",
+   "query": "Athenos crumbled feta 4 oz",
+   "prefer": "Athenos traditional crumbled feta, 4 oz",
+   "qty": 1,
+   "uses": "Sun orzo; Mon pork tenderloin",
+   "if_out_of_stock": "Any crumbled feta 4–6 oz"
+  },
+  {
+   "name": "Eggs",
+   "query": "Vital Farms pasture raised eggs 6 count",
+   "prefer": "Vital Farms pasture-raised large eggs, 6 count",
+   "qty": 1,
+   "uses": "Wed kimchi fried rice (2 eggs)",
+   "if_out_of_stock": "Any pasture-raised or organic eggs, smallest carton"
+  },
+  {
+   "name": "Orzo",
+   "query": "Barilla orzo 16 oz",
+   "prefer": "Barilla orzo 16 oz box (smallest common size)",
+   "qty": 1,
+   "uses": "Sun orzo (¾ cup; rest saved)",
+   "if_out_of_stock": "Any orzo 12–16 oz, or Israeli/pearl couscous (same method, a few minutes longer)"
+  },
+  {
+   "name": "Ready-cooked jasmine rice",
+   "query": "Ben's Original Ready Rice jasmine",
+   "prefer": "Ben's Original Ready Rice Jasmine 8.5 oz pouches",
+   "qty": 2,
+   "uses": "Wed kimchi fried rice",
+   "if_out_of_stock": "Any ready-to-heat plain white jasmine or short-grain rice pouches (~3 cups total); or Seeds of Change jasmine"
+  },
+  {
+   "name": "Gochujang",
+   "query": "gochujang paste",
+   "prefer": "Smallest tub or squeeze tube of gochujang PASTE (e.g. Mother-in-Law's or Chung Jung One), not gochujang 'sauce'",
+   "qty": 1,
+   "uses": "Wed kimchi fried rice",
+   "if_out_of_stock": "Skip; use 2 tsp sriracha + 1 tsp soy sauce + ½ tsp sugar from pantry"
+  }
+ ],
+ "pantry_check": [
+  "soy sauce",
+  "toasted sesame oil",
+  "sesame seeds",
+  "butter",
+  "olive oil",
+  "neutral oil",
+  "salt and pepper",
+  "red pepper flakes",
+  "kimchi (left from earlier weeks; check it's still good)",
+  "Better Than Bouillon chicken base (left from last week)"
+ ]
+}
