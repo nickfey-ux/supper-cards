@@ -1,0 +1,205 @@
+{
+ "week": "2026-12-27",
+ "servings": 3,
+ "items": [
+  {
+   "name": "Salmon fillets, skin on, about 1–1.15 lb (3 portions)",
+   "query": "Atlantic salmon fillet skin on",
+   "prefer": "Responsibly farmed or wild salmon, skin on, 3 portions of 5–6 oz (15–18 oz total); e.g. a 1 lb fillet pack cut into 3, or a 3-portion pack",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "Any salmon 15–20 oz cut into 3 portions (skinless is fine: sear the presentation side first; frozen individually wrapped fillets are fine, thaw in the fridge overnight). Recipe unchanged."
+  },
+  {
+   "name": "Just Bare organic boneless skinless chicken breasts, about 1.5 lb",
+   "query": "Just Bare organic boneless skinless chicken breast",
+   "prefer": "Just Bare organic boneless skinless chicken breasts, a pack of about 1.5 lb (3 breasts)",
+   "qty": 1,
+   "uses": [
+    "chicken-moutarde"
+   ],
+   "if_out_of_stock": "Any organic or no-antibiotics boneless skinless chicken breasts 1.4–1.75 lb; or boneless skinless thighs 1.5 lb (same 165°F, roast 12–15 min)."
+  },
+  {
+   "name": "Niman Ranch pork tenderloin, about 1.5 lb",
+   "query": "Niman Ranch pork tenderloin",
+   "prefer": "Niman Ranch pork tenderloin, 1.25–1.5 lb (one large tenderloin, or a 2-pack if that's the only size: freeze what's left)",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any pork tenderloin 1.25–1.5 lb (1¼ lb is fine, about 53 g protein a serving), or 1.5 lb boneless pork loin chops cut into ½-inch cubes (same 145°F)."
+  },
+  {
+   "name": "365 organic trimmed green beans, 12 oz",
+   "query": "organic trimmed green beans 12 oz",
+   "prefer": "365 Whole Foods organic trimmed green beans, 12 oz bag",
+   "qty": 3,
+   "uses": [
+    "salmon-dill-zaatar-couscous",
+    "chicken-moutarde"
+   ],
+   "if_out_of_stock": "Conventional trimmed green beans 3 × 12 oz, or about 2¼ lb loose green beans. Recipes unchanged."
+  },
+  {
+   "name": "Organic baby spinach, about 8–10 oz",
+   "query": "organic baby spinach 10 oz",
+   "prefer": "Organic baby spinach, one 8–10 oz clamshell (or two 5 oz); recipe uses 7½ oz",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Conventional baby spinach 8–10 oz, or baby kale. Recipe unchanged."
+  },
+  {
+   "name": "Organic grape tomatoes, about 15 oz",
+   "query": "organic grape tomatoes",
+   "prefer": "Organic grape tomatoes: one 1-pint (about 12 oz) plus a 10 oz pack, or a 1 lb pack; recipe uses 15 oz",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any grape or cherry tomatoes, about 15 oz total. Recipe unchanged."
+  },
+  {
+   "name": "Organic red bell pepper, 1 large",
+   "query": "organic red bell pepper",
+   "prefer": "1 large organic red bell pepper (single)",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Conventional red, orange or yellow bell pepper (1 large or 2 small). Recipe unchanged."
+  },
+  {
+   "name": "Lemons, 2 (conventional)",
+   "query": "lemon",
+   "prefer": "2 single conventional lemons",
+   "qty": 2,
+   "uses": [
+    "salmon-dill-zaatar-couscous",
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Organic lemons, or a small bag; keep the extras."
+  },
+  {
+   "name": "Fresh dill, 0.5 oz pack",
+   "query": "fresh dill",
+   "prefer": "Fresh dill, 0.5 oz clamshell (smallest); recipe uses about ⅔",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "1½ tsp dried dill in the sauce and skip the frond garnish (or use chopped parsley on top)."
+  },
+  {
+   "name": "Flat-leaf parsley, 1 bunch",
+   "query": "organic flat leaf parsley bunch",
+   "prefer": "1 bunch flat-leaf (Italian) parsley, organic if available",
+   "qty": 1,
+   "uses": [
+    "chicken-moutarde",
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Curly parsley bunch, or two 0.5 oz parsley packs. Recipes unchanged."
+  },
+  {
+   "name": "Organic garlic, 3-count",
+   "query": "organic garlic 3 count",
+   "prefer": "Organic garlic, 3-count bag (smallest); recipe uses 3 cloves, the rest keeps for coming weeks",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any garlic head (1 is enough), or 1½ tsp jarred minced garlic."
+  },
+  {
+   "name": "Feta, about 6 oz",
+   "query": "Athenos feta",
+   "prefer": "Athenos traditional feta: a 6 oz crumbled tub, or two 4 oz (block if offered); recipe uses 6 oz",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any feta 6–8 oz (block preferred). Recipe unchanged."
+  },
+  {
+   "name": "Sour cream, 8 oz",
+   "query": "Daisy sour cream 8 oz",
+   "prefer": "Daisy pure & natural sour cream, 8 oz (smallest tub); recipe uses 6 tbsp",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "Any regular sour cream 8 oz; or two 5.3 oz cups of Fage Total 5% Greek yogurt (slightly tangier sauce)."
+  },
+  {
+   "name": "Philadelphia cream cheese, 8 oz block",
+   "query": "Philadelphia original cream cheese 8 oz",
+   "prefer": "Philadelphia original cream cheese, 8 oz brick (smallest); recipe uses 3 oz",
+   "qty": 1,
+   "uses": [
+    "chicken-moutarde"
+   ],
+   "if_out_of_stock": "Any plain full-fat cream cheese brick 8 oz, or a tub of plain cream cheese spread (use 3 oz)."
+  },
+  {
+   "name": "Plain couscous, smallest box",
+   "query": "Near East original plain couscous",
+   "prefer": "Near East original plain couscous 10 oz box (regular fine couscous, NOT pearl); recipe uses 3¾ oz, rest keeps for later weeks",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "365 or Roland plain couscous (smallest box); or 3¾ oz of the orzo, boiled 8 minutes and drained, instead."
+  },
+  {
+   "name": "Orzo, 16 oz box",
+   "query": "orzo pasta 16 oz",
+   "prefer": "Barilla or 365 orzo, 16 oz box (smallest common size); recipe uses 6 oz, rest keeps for later weeks",
+   "qty": 1,
+   "uses": [
+    "pork-orzo-skillet"
+   ],
+   "if_out_of_stock": "Any orzo 12–16 oz, or 6 oz ditalini / small shells (cook to package time). Recipe unchanged."
+  },
+  {
+   "name": "Za'atar, small jar",
+   "query": "za'atar seasoning",
+   "prefer": "Za'atar spice blend, smallest jar (about 1–2 oz)",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "Skip it: mix ¾ tsp dried oregano (or thyme) with 1½ tsp sesame seeds and a little extra lemon zest."
+  },
+  {
+   "name": "Dijon mustard, small jar",
+   "query": "Dijon mustard",
+   "prefer": "Maille or Grey Poupon Dijon, smallest jar (about 7–8 oz); recipe uses about 2¼ tbsp",
+   "qty": 1,
+   "uses": [
+    "chicken-moutarde"
+   ],
+   "if_out_of_stock": "Any smooth or whole-grain Dijon. Recipe unchanged."
+  },
+  {
+   "name": "Better Than Bouillon chicken base, 8 oz jar",
+   "query": "Better Than Bouillon roasted chicken base",
+   "prefer": "Better Than Bouillon roasted chicken base (reduced sodium if available), 8 oz jar; recipe uses ¾ tsp, keeps for months",
+   "qty": 1,
+   "uses": [
+    "salmon-dill-zaatar-couscous"
+   ],
+   "if_out_of_stock": "Any chicken bouillon cube or paste for 1 cup + 2 tbsp of stock, or 1 cup + 2 tbsp boxed chicken broth."
+  }
+ ],
+ "pantry_check": [
+  "Dried oregano, garlic powder, red pepper flakes",
+  "Butter, olive oil, kosher salt and black pepper; foil or cooking spray",
+  "Already at home, never buy: soy sauce, sriracha, rice vinegar, toasted sesame oil, sesame seeds, BBQ sauce",
+  "Nothing assumed left over from earlier weeks: orzo, Dijon, chicken base and garlic are on the list. Skip any you find you still have."
+ ]
+}
